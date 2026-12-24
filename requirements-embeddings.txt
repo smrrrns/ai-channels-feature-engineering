@@ -1,0 +1,17 @@
+# Vectorization and clustering (Python 3.11)
+pandas==3.0.2
+numpy==1.26.4
+scipy==1.17.1
+matplotlib==3.10.9
+seaborn==0.13.2
+scikit-learn==1.8.0
+hdbscan==0.8.42
+umap-learn==0.5.12
+sentence-transformers==2.7.0
+transformers==4.41.2
+torch==2.2.2
+nltk==3.9.4
+tqdm==4.67.3
+threadpoolctl==3.6.0
+ipython==9.13.0
+ipykernel==7.2.0
