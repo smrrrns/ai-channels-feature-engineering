@@ -3,3 +3,24 @@ emb_env/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+
+# IDE и окружение
+.idea/
+.vscode/
+.env
+.DS_Store
+
+# Локальные материалы и результаты
+/CLAUDE.md
+/graphify-out/
+/figures/
+/local_archive/
+/data/revised/
+
+# Generated plots and exploratory artifacts
+/data/plots/
+/data/results/candidate_examples/
+/data/results/final_examples/
+/data/results/final_clusters/*/*_k*_clusters.csv
+!/data/results/final_clusters/e5/e5_k15_clusters.csv
+!/data/results/final_clusters/e5/e5_k17_clusters.csv
